@@ -1,0 +1,7 @@
+{
+  "name": "KU Tunnel VPN",
+  "description": "A high-performance, secure VPN interface featuring multi-protocol support, real-time network analytics, and a Gemini-powered network assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
